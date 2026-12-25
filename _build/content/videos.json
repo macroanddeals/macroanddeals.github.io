@@ -1,20 +1,20 @@
 [
   {
-    "id": "will-france-become-the-next-greece",
-    "title": "Will France become the next Greece?",
+    "id": "why-does-an-inverted-yield-curve-scare-markets",
+    "title": "Why does an inverted yield curve scare markets?",
     "track": "macro",
     "regions": [
-      "europe"
+      "global",
+      "north-america"
     ],
     "countries": [
-      "France",
-      "Greece"
+      "United States"
     ],
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "status": "upcoming",
     "youtube_id": "",
     "duration": "",
-    "summary": "France's debt and deficits keep making headlines, and markets are watching what it pays to borrow compared with Germany. Is this 2010 Greece all over again, or a different kind of problem?",
+    "summary": "What the yield curve is, why it normally slopes upward, and what it means when short-term rates rise above long-term ones. With the US as the main example, and what an inverted curve does to share prices and private equity deals.",
     "chain": [],
     "key_points": [],
     "pdf": "",
