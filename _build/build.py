@@ -46,6 +46,7 @@ def page(title, body, depth=0, current=""):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-site-verification" content="HqyfBzcMzRdsy0W3zYD-NrgJh9U7TQiOCodkfyjA2pY" />
 <title>{e(full_title)}</title>
 <meta name="description" content="Short explainers on global macro and private equity deals, from a practitioner. Free.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
