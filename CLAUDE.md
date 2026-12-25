@@ -1,6 +1,6 @@
 # Macro and Deals website: how to work on it
 
-Live site: https://macroanddeals.github.io (GitHub Pages, branch `main`, root). YouTube: @MacroandDeals. The contact email stays macrotodeal@gmail.com on purpose (the Gmail address cannot be renamed).
+Live site: https://macroanddeals.github.io (GitHub Pages, branch `main`, root). YouTube: @MacroandDeals. Public contact email: macroanddeals@gmail.com. The YouTube channel is still owned by the older macrotodeal@gmail.com login until it is moved.
 
 ## Structure
 - `_build/content/videos.json`: one entry per video. Edit this to add or change videos.
@@ -14,6 +14,6 @@ Live site: https://macroanddeals.github.io (GitHub Pages, branch `main`, root). 
 
 ## Rules
 - Regions with no videos stay hidden automatically.
-- No employer name, no deal figures, no personal contact details. The channel email is macrotodeal@gmail.com.
+- No employer name, no deal figures, no personal contact details. The public contact email is macroanddeals@gmail.com.
 - Every page keeps the disclaimer footer.
 - Push directly to `main`; the site updates in 1–2 minutes.

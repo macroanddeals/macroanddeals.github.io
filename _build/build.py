@@ -8,7 +8,7 @@ ROOT = Path(__file__).parent
 OUT = ROOT.parent
 SITE = "Macro and Deals"
 YOUTUBE = "https://www.youtube.com/@MacroandDeals"
-EMAIL = "macrotodeal@gmail.com"
+EMAIL = "macroanddeals@gmail.com"
 
 REGIONS = {
     "global": "Global",
@@ -236,7 +236,7 @@ def build_about():
     <h1>Jawahar Reddy</h1>
     <p class="lede">Chartered Accountant, CFA charterholder and CIMA. Private equity investor working on cross-border deals. Macroeconomic research published on SSRN and ET Edge Insights.</p>
     <p>Macro and Deals covers two things: the world economy (rates, spreads, central banks, currencies and growth) and private equity deals. Each video is short enough for a commute and built on public sources.</p>
-    <p>To get in touch, write to <a href="mailto:macrotodeal@gmail.com">macrotodeal@gmail.com</a>.</p>
+    <p>To get in touch, write to <a href="mailto:macroanddeals@gmail.com">macroanddeals@gmail.com</a>.</p>
   </div>
 </section>"""
     return page("About", body, current="about")
