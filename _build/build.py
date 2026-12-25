@@ -272,6 +272,11 @@ def main():
         files[f"videos/{v['id']}.html"] = build_video(v)
     for name, content in files.items():
         (OUT / name).write_text(content)
+    base = "https://macroanddeals.github.io/"
+    today = datetime.date.today().isoformat()
+    urls = "".join(f"<url><loc>{base}{'' if n == 'index.html' else n}</loc><lastmod>{today}</lastmod></url>" for n in files)
+    (OUT / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n')
+    (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {base}sitemap.xml\n")
     print(f"Built {len(files)} pages into {OUT}")
 
 
