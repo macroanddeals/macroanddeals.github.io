@@ -17,3 +17,4 @@ Live site: https://macroanddeals.github.io (GitHub Pages, branch `main`, root). 
 - No employer name, no deal figures, no personal contact details. The public contact email is macroanddeals@gmail.com.
 - Every page keeps the disclaimer footer.
 - Push directly to `main`; the site updates in 1–2 minutes.
+- Keep the google-site-verification meta tag in build.py: it keeps Google Search Console ownership verified. build.py also writes sitemap.xml and robots.txt.
