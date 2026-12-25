@@ -1,6 +1,6 @@
-# Macro to Deal website: how to work on it
+# Macro and Deals website: how to work on it
 
-Live site: https://macrotodeal.github.io (GitHub Pages, branch `main`, root).
+Live site: https://macroanddeals.github.io (GitHub Pages, branch `main`, root). YouTube: @MacroandDeals. The contact email stays macrotodeal@gmail.com on purpose (the Gmail address cannot be renamed).
 
 ## Structure
 - `_build/content/videos.json`: one entry per video. Edit this to add or change videos.

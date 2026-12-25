@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""Builds the Macro to Deal site pages from _build/content/videos.json into the repo root.
+"""Builds the Macro and Deals site pages from _build/content/videos.json into the repo root.
 assets/ and downloads/ live at the repo root and are edited directly."""
 import json, html, shutil, datetime
 from pathlib import Path
 
 ROOT = Path(__file__).parent
 OUT = ROOT.parent
-SITE = "Macro to Deal"
-YOUTUBE = "https://www.youtube.com/@macrotodeal"
+SITE = "Macro and Deals"
+YOUTUBE = "https://www.youtube.com/@MacroandDeals"
 EMAIL = "macrotodeal@gmail.com"
 
 REGIONS = {
@@ -60,7 +60,7 @@ def page(title, body, depth=0, current=""):
   <div class="wrap header-inner">
     <a class="brand" href="{p}index.html" aria-label="{SITE} home">
       <img class="brand-mark" src="{p}assets/logo.svg" alt="" width="32" height="32">
-      <span>Macro to Deal</span>
+      <span>Macro and Deals</span>
     </a>
     <nav class="main-nav" aria-label="Main">
       {nav("macro.html", "Macro", "macro")}
@@ -76,7 +76,7 @@ def page(title, body, depth=0, current=""):
 <footer class="site-footer">
   <div class="wrap footer-inner">
     <p>Personal views. Education only, not investment advice or a recommendation. Public sources only. <a href="{p}disclaimer.html">Full disclaimer</a></p>
-    <p><a href="{YOUTUBE}">YouTube</a> <span aria-hidden="true">/</span> <a href="mailto:{EMAIL}">{EMAIL}</a> <span aria-hidden="true">/</span> © {datetime.date.today().year} Macro to Deal</p>
+    <p><a href="{YOUTUBE}">YouTube</a> <span aria-hidden="true">/</span> <a href="mailto:{EMAIL}">{EMAIL}</a> <span aria-hidden="true">/</span> © {datetime.date.today().year} Macro and Deals</p>
   </div>
 </footer>
 </body>
@@ -235,7 +235,7 @@ def build_about():
   <div class="about-text">
     <h1>Jawahar Reddy</h1>
     <p class="lede">Chartered Accountant, CFA charterholder and CIMA. Private equity investor working on cross-border deals. Macroeconomic research published on SSRN and ET Edge Insights.</p>
-    <p>Macro to Deal covers two things: the world economy (rates, spreads, central banks, currencies and growth) and private equity deals. Each video is short enough for a commute and built on public sources.</p>
+    <p>Macro and Deals covers two things: the world economy (rates, spreads, central banks, currencies and growth) and private equity deals. Each video is short enough for a commute and built on public sources.</p>
     <p>To get in touch, write to <a href="mailto:macrotodeal@gmail.com">macrotodeal@gmail.com</a>.</p>
   </div>
 </section>"""
@@ -246,7 +246,7 @@ def build_disclaimer():
     body = """
 <section class="prose wrap">
   <h1>Disclaimer</h1>
-  <p>Everything on Macro to Deal, including videos, notes and downloads, is personal opinion, made for education only. It isn't investment, legal or tax advice, and it isn't a recommendation to buy or sell any security.</p>
+  <p>Everything on Macro and Deals, including videos, notes and downloads, is personal opinion, made for education only. It isn't investment, legal or tax advice, and it isn't a recommendation to buy or sell any security.</p>
   <p>The content uses public sources only. It doesn't cover, and never draws on, any confidential, live or private transaction, or any information from the author's employer.</p>
   <p>Companies are mentioned only as examples of how markets and deals work. Figures are correct to the best of my knowledge on the date shown, and they go out of date. Check the original sources before relying on anything.</p>
   <p>Third-party documents are linked to their original publishers and remain their property.</p>
