@@ -52,6 +52,8 @@ def page(title, body, depth=0, current=""):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<meta property="og:site_name" content="{SITE}">
+<script type="application/ld+json">{{"@context":"https://schema.org","@type":"WebSite","name":"{SITE}","alternateName":"MacroandDeals","url":"https://macroanddeals.github.io/"}}</script>
 <link rel="icon" href="{p}assets/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="{p}assets/style.css">
 </head>
